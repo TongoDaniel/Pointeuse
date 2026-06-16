@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pointeuse — Mes horaires</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Pointeuse</h1>
+    <div class="card">
+      <h2>Mes horaires</h2>
+      <input type="text" id="login" placeholder="Login" />
+      <input type="password" id="password" placeholder="Mot de passe" />
+      <button id="btn-schedule" type="button">Consulter</button>
+      <p id="message" class="message"></p>
+    </div>
+    <div id="results" class="card hidden">
+      <h2>Historique</h2>
+      <ul id="liste-horaires"></ul>
+    </div>
+    <p class="link"><a href="pointage.html">Retour au pointage</a></p>
+  </div>
+  <script type="module" src="src/historique.ts"></script>
+</body>
+</html>

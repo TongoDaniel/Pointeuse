@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pointeuse — Pointage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Pointeuse</h1>
+    <div class="card">
+      <h2>Pointer mon temps</h2>
+      <input type="text" id="login" placeholder="Login" />
+      <input type="password" id="password" placeholder="Mot de passe" />
+      <div class="btn-row">
+        <button id="btn-arrived" type="button" class="btn-success">Arrivée</button>
+        <button id="btn-departure" type="button" class="btn-danger">Départ</button>
+      </div>
+      <p id="message" class="message"></p>
+      <p class="link"><a href="historique.html">Voir mes horaires</a></p>
+    </div>
+  </div>
+  <script type="module" src="src/pointage.ts"></script>
+</body>
+</html>
